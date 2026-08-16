@@ -1,0 +1,11 @@
+order_id,customer_name,product,category,quantity,price,status
+1001,Alice Johnson,Wireless Mouse,Electronics,2,25.99,Delivered
+1002,Bob Smith,Mechanical Keyboard,Electronics,1,89.50,Shipped
+1003,Carol White,USB-C Hub,Accessories,3,19.99,Delivered
+1004,David Brown,Ergonomic Chair,Furniture,1,249.00,Processing
+1005,Emma Davis,Laptop Stand,Accessories,2,34.50,Delivered
+1006,Frank Wilson,Noise Cancelling Headphones,Electronics,1,199.99,Cancelled
+1007,Grace Lee,Standing Desk,Furniture,1,399.00,Delivered
+1008,Henry Taylor,Webcam 4K,Electronics,1,79.99,Delivered
+1009,Isabella Clark,Desk Mat,Accessories,4,15.00,Shipped
+1010,Jack Martinez,Monitor Arm,Furniture,2,45.00,Delivered
